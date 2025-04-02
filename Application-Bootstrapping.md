@@ -1,4 +1,3 @@
-# **Application Bootstrapping**  
 *(For Internal Documentation)*  
 
 ## **1. Overview**  
